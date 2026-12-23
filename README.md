@@ -1,5 +1,7 @@
 # eCFR.io MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lrehmann-ecfr-mcp-e61957df/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lrehmann-ecfr-mcp-e61957df)
+
 Search and read the US Code of Federal Regulations through [eCFR.io](https://ecfr.io), with **legal citations and inline Markdown citations that include the site link**. Read-only, free, no API key.
 
 ## Connect to the hosted server
